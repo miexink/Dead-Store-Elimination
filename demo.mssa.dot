@@ -1,0 +1,9 @@
+digraph "MSSA_demo" {
+  node [shape=box,fontname="Courier"];
+  "0x6000008dc400" [label="1 = MemoryDef(liveOnEntry)"];
+  "0x6000008dc540" [label="2 = MemoryDef(1)"];
+  "0x6000017dc0a0" [label="MemoryUse(2)"];
+  "0x6000008dc4a0" -> "0x6000008dc400";
+  "0x6000008dc400" -> "0x6000008dc540";
+  "0x6000008dc540" -> "0x6000017dc0a0" [style=dashed];
+}
